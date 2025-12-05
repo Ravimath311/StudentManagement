@@ -1,0 +1,14 @@
+{% extends "base.html" %}
+
+{% block content %}
+<h2>Student Details</h2>
+
+<p><strong>Name:</strong> {{ student.name }}</p>
+<p><strong>Email:</strong> {{ student.email }}</p>
+<p><strong>Age:</strong> {{ student.age }}</p>
+<p><strong>Course:</strong> {{ student.course }}</p>
+<p><strong>Join Date:</strong> {{ student.join_date }}</p>
+
+<a href="/students/">Back</a>
+
+{% endblock %}
